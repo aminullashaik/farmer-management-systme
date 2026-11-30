@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const authMiddleware_1 = require("../middleware/authMiddleware");
+const responseController_1 = require("../controllers/responseController");
+const router = (0, express_1.Router)();
+router.get("/:enrollmentId/responses", authMiddleware_1.authenticateToken, responseController_1.getEnrollmentResponses);
+router.post("/:enrollmentId/responses", authMiddleware_1.authenticateToken, responseController_1.submitEnrollmentResponses);
+router.delete("/:enrollmentId/responses/:questionId", authMiddleware_1.authenticateToken, responseController_1.deleteEnrollmentResponse);
+exports.default = router;
