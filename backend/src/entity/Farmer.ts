@@ -12,7 +12,7 @@ export class Farmer {
     @Column({ type: "varchar", length: 100 })
     name: string;
 
-    @Column({ type: "varchar", length: 15 })
+    @Column({ type: "varchar", length: 15, nullable: true })
     phoneNumber: string;
 
     @Column({ type: "varchar", length: 150 })
