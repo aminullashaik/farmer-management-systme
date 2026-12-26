@@ -1,6 +1,0 @@
-{
-    "liveServer.settings.multiRootWorkspaceName": "farmer-management",
-    "typescript.preferences.importModuleSpecifier": "relative",
-    "javascript.preferences.importModuleSpecifier": "relative",
-    "typescript.preferences.importModuleSpecifierEnding": "minimal"
-}
