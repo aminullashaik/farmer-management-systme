@@ -13,7 +13,7 @@ export class Technician {
     @Column({ type: "varchar", length: 100 })
     name: string;
 
-    @Column({ type: "varchar", length: 15 })
+    @Column({ type: "varchar", length: 15, nullable: true })
     phoneNumber: string;
 
     @Column({ type: "varchar", length: 40, unique: true })
